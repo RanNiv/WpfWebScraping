@@ -1,0 +1,323 @@
+<Page x:Class="WpfWebScraping.ArticleReaderPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      mc:Ignorable="d"
+      Title="Reader"
+      Background="#0F1115">
+    <Page.Resources>
+        <Style x:Key="ReaderCardStyle" TargetType="Border">
+            <Setter Property="CornerRadius" Value="18" />
+            <Setter Property="Background" Value="#171A21" />
+            <Setter Property="BorderBrush" Value="#2A2F3A" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="Padding" Value="24" />
+        </Style>
+
+        <Style x:Key="ReaderParagraphTextStyle" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="#E7ECF6" />
+            <Setter Property="FontSize" Value="18" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+            <Setter Property="LineHeight" Value="30" />
+            <Setter Property="Margin" Value="0,0,0,16" />
+        </Style>
+
+        <Style x:Key="PanelButtonStyle" TargetType="Button">
+            <Setter Property="Height" Value="32" />
+            <Setter Property="MinWidth" Value="84" />
+            <Setter Property="Padding" Value="12,0" />
+            <Setter Property="FontSize" Value="11.5" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Background" Value="#20252E" />
+            <Setter Property="Foreground" Value="#D8DEEA" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+    </Page.Resources>
+
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="16" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Border Style="{StaticResource ReaderCardStyle}"
+                Padding="14">
+            <StackPanel Margin="8,0,0,0">
+                <StackPanel Orientation="Horizontal"
+                            HorizontalAlignment="Left">
+                    <Button Content="Back"
+                            Width="96"
+                            Height="36"
+                            Padding="12,0"
+                            FontSize="12"
+                            FontWeight="SemiBold"
+                            Background="#20252E"
+                            Foreground="#D8DEEA"
+                            BorderThickness="0"
+                            Cursor="Hand"
+                            Click="BackButton_Click" />
+
+                    <Button x:Name="CopyButton"
+                            Margin="10,0,0,0"
+                            Content="Copy"
+                            Width="96"
+                            Height="36"
+                            Padding="12,0"
+                            FontSize="12"
+                            FontWeight="SemiBold"
+                            Background="#20252E"
+                            Foreground="#D8DEEA"
+                            BorderThickness="0"
+                            Cursor="Hand"
+                            Click="CopyButton_Click" />
+
+                    <Button x:Name="PrintButton"
+                            Margin="10,0,0,0"
+                            Content="Print"
+                            Width="96"
+                            Height="36"
+                            Padding="12,0"
+                            FontSize="12"
+                            FontWeight="SemiBold"
+                            Background="#20252E"
+                            Foreground="#D8DEEA"
+                            BorderThickness="0"
+                            Cursor="Hand"
+                            Click="PrintButton_Click" />
+                </StackPanel>
+
+                <Border Margin="0,16,0,0"
+                        Background="#10131A"
+                        BorderBrush="#2A2F3A"
+                        BorderThickness="1"
+                        CornerRadius="16"
+                        Padding="14">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="2.1*" />
+                            <ColumnDefinition Width="16" />
+                            <ColumnDefinition Width="1*" />
+                        </Grid.ColumnDefinitions>
+
+                        <StackPanel Grid.Column="0" Margin="8,0,0,0">
+                            <TextBlock Text="Saved article reader"
+                                       Foreground="#AAB2C0"
+                                       FontSize="11"
+                                       FontWeight="SemiBold"
+                                       Margin="0,0,0,6"
+                                       TextWrapping="Wrap" />
+                            <TextBlock Text="{Binding ArticleTitle}"
+                                       Foreground="White"
+                                       FontSize="30"
+                                       FontWeight="SemiBold"
+                                       TextWrapping="Wrap" />
+                            <TextBlock Text="{Binding Subtitle}"
+                                       Foreground="#AAB2C0"
+                                       FontSize="13"
+                                       Margin="0,10,0,0"
+                                       TextWrapping="Wrap"
+                                       LineHeight="20" />
+
+                            <Border Background="#20252E"
+                                    CornerRadius="999"
+                                   
+                                    Margin="0,0,0,0"
+                                    HorizontalAlignment="Left">
+                                <TextBlock Text="{Binding SavedAtText}"
+                                           Foreground="#D8DEEA"
+                                           FontSize="12"
+                                           FontWeight="SemiBold" />
+                            </Border>
+
+                            <Border Style="{StaticResource ReaderCardStyle}"
+                                    Padding="0"
+                                    Margin="0,12,0,0"
+                                    Height="680">
+                                <wv2:WebView2 x:Name="ArticleWebView"
+                                              HorizontalAlignment="Stretch"
+                                              VerticalAlignment="Stretch" />
+                            </Border>
+                        </StackPanel>
+
+                        <Border Grid.Column="2"
+                                Background="#10131A"
+                                BorderBrush="#2A2F3A"
+                                BorderThickness="1"
+                                CornerRadius="16"
+                                Padding="18">
+                            <StackPanel>
+                                <TextBlock Text="Vocabulary"
+                                           Foreground="#5280DA"
+                                           FontSize="12"
+                                           FontWeight="SemiBold"
+                                           Margin="0,0,0,6"
+                                           TextWrapping="Wrap" />
+                                <TextBlock Text="Rare English words with Hebrew translations for this article."
+                                           Foreground="White"
+                                           FontSize="22"
+                                           FontWeight="SemiBold"
+                                           TextWrapping="Wrap" />
+                                <TextBlock Text="The vocabulary lives in a single JSON catalog next to Articles.html, so it can be edited manually without changing the archive markup."
+                                           Foreground="#AAB2C0"
+                                           FontSize="13"
+                                           Margin="0,10,0,0"
+                                           TextWrapping="Wrap"
+                                           LineHeight="20" />
+
+                                <Border Margin="0,14,0,0"
+                                        Background="#20252E"
+                                        CornerRadius="14"
+                                        Padding="12">
+                                    <StackPanel>
+                                        <TextBlock Text="Saved terms"
+                                                   Foreground="#D8DEEA"
+                                                   FontSize="12"
+                                                   FontWeight="SemiBold"
+                                                   Margin="0,0,0,6" />
+                                        <TextBlock x:Name="VocabularyStatusTextBlock"
+                                                   Foreground="#AAB2C0"
+                                                   FontSize="11.5"
+                                                   TextWrapping="Wrap"
+                                                   LineHeight="16" />
+                                        <TextBlock x:Name="VocabularyEmptyTextBlock"
+                                                   Text="No vocabulary has been added yet. Select a rare word and save it here."
+                                                   Foreground="#AAB2C0"
+                                                   FontSize="11.5"
+                                                   TextWrapping="Wrap"
+                                                   LineHeight="16"
+                                                   Margin="0,8,0,0" />
+
+                                        <ListBox x:Name="VocabularyListBox"
+                                                 Height="190"
+                                                 Margin="0,10,0,0"
+                                                 Background="Transparent"
+                                                 BorderThickness="0"
+                                                 SelectionChanged="VocabularyListBox_SelectionChanged"
+                                                 ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                                                 ScrollViewer.VerticalScrollBarVisibility="Auto">
+                                            <ListBox.ItemContainerStyle>
+                                                <Style TargetType="ListBoxItem">
+                                                    <Setter Property="Margin" Value="0,0,0,10" />
+                                                    <Setter Property="Padding" Value="0" />
+                                                    <Setter Property="BorderThickness" Value="0" />
+                                                    <Setter Property="Background" Value="Transparent" />
+                                                    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                                                </Style>
+                                            </ListBox.ItemContainerStyle>
+                                            <ListBox.ItemTemplate>
+                                                <DataTemplate>
+                                                    <Border Background="#171A21"
+                                                            BorderBrush="#2A2F3A"
+                                                            BorderThickness="1"
+                                                            CornerRadius="12"
+                                                            Padding="12">
+                                                        <StackPanel>
+                                                            <Grid>
+                                                                <Grid.ColumnDefinitions>
+                                                                    <ColumnDefinition Width="*" />
+                                                                    <ColumnDefinition Width="Auto" />
+                                                                </Grid.ColumnDefinitions>
+                                                                <TextBlock Text="{Binding EnglishTerm}"
+                                                                           Foreground="White"
+                                                                           FontSize="14"
+                                                                           FontWeight="SemiBold"
+                                                                           TextWrapping="Wrap" />
+                                                                <TextBlock Grid.Column="1"
+                                                                           Text="{Binding DisplayOrder}"
+                                                                           Foreground="#AAB2C0"
+                                                                           FontSize="11"
+                                                                           FontWeight="SemiBold"
+                                                                           Margin="10,0,0,0" />
+                                                            </Grid>
+                                                            <TextBlock Text="{Binding HebrewTranslation}"
+                                                                       Foreground="#D8DEEA"
+                                                                       FontSize="12"
+                                                                       Margin="0,6,0,0"
+                                                                       TextWrapping="Wrap" />
+                                                            <TextBlock Text="{Binding Note}"
+                                                                       Foreground="#AAB2C0"
+                                                                       FontSize="11"
+                                                                       Margin="0,6,0,0"
+                                                                       TextWrapping="Wrap">
+                                                                <TextBlock.Style>
+                                                                    <Style TargetType="TextBlock">
+                                                                        <Setter Property="Visibility" Value="Visible" />
+                                                                        <Style.Triggers>
+                                                                            <Trigger Property="Text" Value="">
+                                                                                <Setter Property="Visibility" Value="Collapsed" />
+                                                                            </Trigger>
+                                                                        </Style.Triggers>
+                                                                    </Style>
+                                                                </TextBlock.Style>
+                                                            </TextBlock>
+                                                        </StackPanel>
+                                                    </Border>
+                                                </DataTemplate>
+                                            </ListBox.ItemTemplate>
+                                        </ListBox>
+                                    </StackPanel>
+                                </Border>
+
+                                <Border Margin="0,14,0,0"
+                                        Background="#20252E"
+                                        CornerRadius="14"
+                                        Padding="12">
+                                    <StackPanel>
+                                        <TextBlock Text="Edit term"
+                                                   Foreground="#D8DEEA"
+                                                   FontSize="12"
+                                                   FontWeight="SemiBold"
+                                                   Margin="0,0,0,8" />
+                                        <TextBox x:Name="VocabularyEnglishTextBox"
+                                                 Height="36"
+                                                 Padding="12,0"
+                                                 Background="#10131A"
+                                                 Foreground="White"
+                                                 BorderBrush="#2A2F3A"
+                                                 BorderThickness="1"
+                                                 CaretBrush="White"
+                                                 FontSize="12.5"
+                                                 ToolTip="English term" />
+                                        <TextBox x:Name="VocabularyHebrewTextBox"
+                                                 Height="36"
+                                                 Margin="0,8,0,0"
+                                                 Padding="12,0"
+                                                 Background="#10131A"
+                                                 Foreground="White"
+                                                 BorderBrush="#2A2F3A"
+                                                 BorderThickness="1"
+                                                 CaretBrush="White"
+                                                 FontSize="12.5"
+                                                 ToolTip="Hebrew translation" />
+
+                                        <StackPanel Orientation="Horizontal"
+                                                    Margin="0,10,0,0">
+                                            <Button x:Name="SaveVocabularyButton"
+                                                    Content="Add / Update"
+                                                    Style="{StaticResource PanelButtonStyle}"
+                                                    Click="SaveVocabularyButton_Click" />
+                                            <Button x:Name="DeleteVocabularyButton"
+                                                    Margin="8,0,0,0"
+                                                    Content="Delete"
+                                                    Style="{StaticResource PanelButtonStyle}"
+                                                    Click="DeleteVocabularyButton_Click" />
+                                            <Button x:Name="ClearVocabularyButton"
+                                                    Margin="8,0,0,0"
+                                                    Content="Clear"
+                                                    Style="{StaticResource PanelButtonStyle}"
+                                                    Click="ClearVocabularyButton_Click" />
+                                        </StackPanel>
+                                    </StackPanel>
+                                </Border>
+                            </StackPanel>
+                        </Border>
+                    </Grid>
+                </Border>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>
