@@ -1,0 +1,14 @@
+{
+  "playwrightTarget": {
+    "name": "Thenewstack",
+    "contentSelector": {
+      "tag": "div",
+      "class": "content-column content-column-post-body"
+    }
+  },
+  "instructions": [
+    "Paste or edit the article address in the app.",
+    "Run Playwright to open the page and capture the article body.",
+    "Save the extracted content into Articles.html."
+  ]
+}

@@ -1,0 +1,181 @@
+﻿Diagnose log at 2026-04-09T15:18:55Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.6.1+786ab03440ddc82e807a97c0e540f5247e44cec6
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+HOMEPATH=\Users\Ran
+DriverData=C:\Windows\System32\Drivers\DriverData
+COMPUTERNAME=DESKTOP-TGC6VB7
+GIT_TRACE2_PARENT_SID=a3b76af0-1f43-4d38-9b8b-b99966d6d8c7
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+OneDrive=C:\Users\Ran\OneDrive
+CODEX_THREAD_ID=019d72d0-4a6d-7572-b493-0560a9cf7f49
+SESSIONNAME=Console
+GIT_CONFIG_KEY_0=safe.directory
+TMP=C:\Users\Ran\AppData\Local\Temp
+LC_CTYPE=C.UTF-8
+USERDOMAIN=DESKTOP-TGC6VB7
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+VSCODE_IPC_HOOK=\\.\pipe\2a61d256-1.115.0-main-sock
+SystemDrive=C:
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+TEMP=C:\Users\Ran\AppData\Local\Temp
+LOCALAPPDATA=C:\Users\Ran\AppData\Local
+MSYSTEM=MINGW64
+TERM=xterm-256color
+PROCESSOR_IDENTIFIER=AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD
+ProgramData=C:\ProgramData
+windir=C:\WINDOWS
+LESS=
+PROCESSOR_REVISION=5000
+GIT_CONFIG_VALUE_0=C:\Users\Ran\source\repos\WpfWebScraping
+VSCODE_DOTNET_INSTALL_TOOL_ORIGINAL_HOME=undefined
+PROCESSOR_LEVEL=25
+NUMBER_OF_PROCESSORS=16
+PATH=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\Ran\bin;C:\Users\Ran\.codex\tmp\arg0\codex-arg0sNPuND;C:\Users\Ran\AppData\Local\Programs\Microsoft VS Code;C:\Program Files\Microsoft\jdk-11.0.12.7-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Users\Ran\.aspire\bin;C:\Users\Ran\AppData\Local\Microsoft\WindowsApps;C:\Users\Ran\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Ran\.dotnet\tools;C:\Users\Ran\AppData\Roaming\npm;C:\Users\Ran\.dotnet\tools;C:\Users\Ran\.local\bin;;c:\Users\Ran\.vscode\extensions\openai.chatgpt-26.406.31014-win32-x64\bin\windows-x86_64
+GIT_CONFIG_COUNT=1
+ProgramFiles(x86)=C:\Program Files (x86)
+PUBLIC=C:\Users\Public
+VSCODE_NLS_CONFIG={"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"C:\\Users\\Ran\\AppData\\Local\\Programs\\Microsoft VS Code\\41dd792b5e\\resources\\app\\out\\nls.messages.json","locale":"en-us","availableLanguages":{}}
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+VSCODE_ESM_ENTRYPOINT=vs/workbench/api/node/extensionHostProcess
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_29628_ABTZXZVFGAOOTKPO
+PAGER=more.com
+PLINK_PROTOCOL=ssh
+COLORTERM=truecolor
+ProgramW6432=C:\Program Files
+GIT_PAGER=more.com
+ProgramFiles=C:\Program Files (x86)
+DEBUG=release
+VSCODE_CODE_CACHE_PATH=C:\Users\Ran\AppData\Roaming\Code\CachedData\41dd792b5e652393e7787322889ed5fdc58bd75b
+TMPDIR=C:\Users\Ran\AppData\Local\Temp
+SystemRoot=C:\WINDOWS
+HOME=C:\Users\Ran
+VSCODE_HANDLES_UNCAUGHT_ERRORS=true
+CODEX_INTERNAL_ORIGINATOR_OVERRIDE=codex_vscode
+CommonProgramW6432=C:\Program Files\Common Files
+EFC_8920_344590478=1
+VSCODE_CWD=C:\Users\Ran\AppData\Local\Programs\Microsoft VS Code
+USERPROFILE=C:\Users\Ran
+USERDOMAIN_ROAMINGPROFILE=DESKTOP-TGC6VB7
+APPDATA=C:\Users\Ran\AppData\Roaming
+HOMEDRIVE=C:
+RUST_LOG=warn
+VSCODE_PID=29628
+LOGONSERVER=\\DESKTOP-TGC6VB7
+PSModulePath=C:\Users\Ran\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+ELECTRON_RUN_AS_NODE=1
+USERNAME=Ran
+PROCESSOR_ARCHITEW6432=AMD64
+PROCESSOR_ARCHITECTURE=x86
+OS=Windows_NT
+ComSpec=C:\WINDOWS\system32\cmd.exe
+EFC_8920_1592913036=1
+VSCODE_CRASH_REPORTER_PROCESS_TYPE=extensionHost
+OneDriveConsumer=C:\Users\Ran\OneDrive
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\Ran\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\Ran\AppData\Local\Temp\f0fe47998f8c68fd72a9d24a'... OK
+Reading from temporary file 'C:\Users\Ran\AppData\Local\Temp\f0fe47998f8c68fd72a9d24a'... OK
+Deleting temporary file 'C:\Users\Ran\AppData\Local\Temp\f0fe47998f8c68fd72a9d24a'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\CodexSandboxOnline
+UserDataDirectoryPath: C:\Users\CodexSandboxOnline\.gcm
+GetCurrentDirectory(): C:\Users\Ran\source\repos\WpfWebScraping
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: False
+Exception:
+System.Net.Http.HttpRequestException: An error occurred while sending the request. ---> System.Net.WebException: The remote name could not be resolved: 'example.com'
+   at System.Net.HttpWebRequest.EndGetResponse(IAsyncResult asyncResult)
+   at System.Net.Http.HttpClientHandler.GetResponseCallback(IAsyncResult ar)
+   --- End of inner exception stack trace ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at GitCredentialManager.Diagnostics.NetworkingDiagnostic.<RunInternalAsync>d__4.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at GitCredentialManager.Diagnostics.Diagnostic.<RunAsync>d__6.MoveNext()
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... warning: HEAD request failed
+Sending HEAD request to http://httpforever.com...
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.49.0.windows.1'
+Locating current repository...Git repository at 'C:/Users/Ran/source/repos/WpfWebScraping/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=true
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/Ran/.gitconfig	user.name=Ran Niv
+file:C:/Users/Ran/.gitconfig	user.email=nivran9@gmail.com
+file:C:/Users/Ran/.gitconfig	pull.rebase=false
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.ignorecase=true
+file:.git/config	branch.main.vscode-merge-base=origin/main
+file:.git/config	remote.main.url=https://github.com/RanNiv/WpfWebScraping.git
+file:.git/config	remote.main.fetch=+refs/heads/*:refs/remotes/main/*
+file:.git/config	http.sslbackend=openssl
+file:.git/config	http.sslcainfo=C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt
+command line:	safe.directory=C:\Users\Ran\source\repos\WpfWebScraping
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
